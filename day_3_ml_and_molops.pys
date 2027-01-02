@@ -1,0 +1,41 @@
+scilit = learn
+a popular python libarry used to build,train, test and evalute machine learning models also called in python code
+
+with scikit-learn existing alogrithms
+
+requriment
+split data=train test split()
+train model= fit()
+predict output=predict()
+
+
+
+joblib is a python library used to save and load trained machine learning models.
+
+joblib solves this problem by saving the trained model into a file
+
+1 save the trained model 
+imporet joblib
+
+joblib.dum (model, "student model.pkl")
+
+.joblib.dump() - saves the model
+.loded model - your previously trained model.
+
+
+FastApi?
+fastapi is a morden python web frame work used to biuld apis quiclky and efficiently.
+
+what is api 
+api stands for application programming interface
+it act as a communication bridge between two applications 
+
+what are the http methods.
+GET - retrive data
+POST - send/create data
+PUT - update data
+DELETE - delete data 
+
+
+
+
